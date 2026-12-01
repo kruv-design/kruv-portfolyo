@@ -5,7 +5,7 @@ import { isPlaceholderEnv } from "@/lib/demo-data";
 import { listPublishedHaftalikPosts } from "@/lib/haftalik";
 import type { BlogPost } from "@/types";
 
-/** Lobide ilk 8 saniye kapağı. Figma Opera Bosphorus, node 282:62. */
+/** Lobide ilk 8 saniye kapağı — Opera resepsiyon/lobi (g01), artboard değil. */
 const LOBBY_COVER = "/blog/lobide-ilk-8-saniye-kapak.jpg";
 const LOBBY_SLUGS = new Set(["first-8-seconds", "lobide-ilk-8-saniye"]);
 

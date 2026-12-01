@@ -1379,23 +1379,30 @@ i {
 
 @media (min-width: 900px) {
   .project-next-banner {
-    padding: var(--space-10);
+    padding: 0 var(--space-6) var(--space-10);
   }
 
   .project-next-banner__grid {
-    grid-template-columns: 42fr 58fr;
-    grid-template-areas: "meta media";
-    gap: var(--space-10);
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "media"
+      "meta";
+    gap: var(--space-8);
     align-items: start;
   }
 
   .project-next-banner__meta {
-    justify-content: center;
-    padding: var(--space-4) var(--space-8) var(--space-4) 0;
+    justify-content: flex-end;
+    padding: 0;
+    gap: var(--space-4);
   }
 
   .project-next-banner__media {
-    border-radius: var(--radius-md);
+    margin-inline: calc(-1 * var(--space-6));
+    width: calc(100% + 2 * var(--space-6));
+    border-radius: 0;
+    border-top-left-radius: calc(var(--radius-lg) - 1px);
+    border-top-right-radius: calc(var(--radius-lg) - 1px);
   }
 
   .project-next-banner__eyebrow--mobile {
@@ -1404,6 +1411,19 @@ i {
 
   .project-next-banner__eyebrow--desktop {
     display: block;
+  }
+
+  .project-next-banner__title {
+    margin-top: 0;
+  }
+
+  .project-next-banner__progress {
+    margin-top: var(--space-6);
+  }
+
+  .project-next-banner__cta-btn {
+    align-self: flex-start;
+    margin-top: var(--space-6);
   }
 }
 
@@ -1549,6 +1569,33 @@ i {
   inset: auto;
   width: 100%;
   height: auto;
+}
+
+/* Doğal oran + video: poster gizlenince yükseklik düşmesin (Billboard vb.) */
+.project-detail-media--natural.project-detail-media--gallery:has(.project-detail-media__video) {
+  aspect-ratio: var(--project-media-aspect-ratio);
+  min-height: min(52vw, 28rem);
+}
+
+.project-detail-media--natural.project-detail-media--gallery
+  .project-detail-media__poster-wrap.is-under-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  clip: auto;
+  overflow: hidden;
+}
+
+.project-detail-media--natural.project-detail-media--gallery .project-detail-media__video.is-visible {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  transform: none;
+  background: var(--gray-100);
 }
 .project-detail-media--natural .project-detail-media-img,
 .project-detail-media--natural .project-detail-cover-img {
@@ -3865,8 +3912,34 @@ i {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+/* 4 video — 2×2 (hospitality ile aynı ritim, hücreler daha geniş) */
 .protel-clients__videos--count-4 {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(var(--space-3), 3.5vw, var(--protel-media-gap));
+  align-items: start;
+  justify-items: center;
+}
+
+.protel-clients__videos--count-4 .protel-clients__video {
+  width: 100%;
+  max-width: 100%;
+}
+
+.protel-clients__videos--count-4 .protel-video__el {
+  width: 100%;
+  max-height: min(58dvh, 38rem);
+  height: auto;
+  object-fit: contain;
+}
+
+@media (min-width: 900px) {
+  .protel-clients__videos--count-4 {
+    gap: clamp(var(--space-4), 2.5vw, var(--space-8));
+  }
+
+  .protel-clients__videos--count-4 .protel-video__el {
+    max-height: min(62dvh, 42rem);
+  }
 }
 
 @media (max-width: 899px) {
@@ -3876,10 +3949,16 @@ i {
     gap: var(--space-2);
   }
 
-  /* 4’lü: mobilde tek sıra, sıkı aralık — ekrana sığsın */
   .protel-clients__videos--count-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: var(--space-1);
+    gap: var(--space-3);
+  }
+
+  .protel-clients__videos--count-4 .protel-clients__video {
+    max-width: none;
+  }
+
+  .protel-clients__videos--count-4 .protel-video__el {
+    max-height: min(52dvh, 36rem);
   }
 
   .protel-clients__video .protel-video__el {
@@ -4453,11 +4532,17 @@ i {
   display: none;
 }
 
-/* Videolar — hospitality tarzı 4’lü grid, tam genişlik */
+/* Videolar — 2×2 grid, tam shell genişliği */
 .marketing-home-figma .home-social-clients .protel-clients__videos {
   width: 100%;
   max-width: 100%;
   margin-inline: auto;
+}
+
+@media (max-width: 899px) {
+  .marketing-home-figma .home-social-clients .protel-clients__videos--count-4 {
+    --protel-media-gap: var(--space-4);
+  }
 }
 
 @media (min-width: 900px) {

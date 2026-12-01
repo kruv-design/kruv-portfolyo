@@ -48,6 +48,24 @@ export function ProjectNextBanner({
         aria-label={ariaLabel}
       >
         <div className="project-next-banner__grid">
+          <div className="project-next-banner__media">
+            {cover ? (
+              <ProjectDetailImage
+                src={cover}
+                alt=""
+                variant="cover"
+                fit="natural"
+                sizes="(max-width: 899px) 100vw, min(100vw, var(--project-detail-gallery-width))"
+              />
+            ) : (
+              <ImagePlaceholder
+                label={nextProject.baslik[0] ?? "•"}
+                color={nextProject.renk}
+                className="project-next-banner__placeholder"
+              />
+            )}
+          </div>
+
           <div className="project-next-banner__meta">
             <p className="section-tag project-next-banner__eyebrow project-next-banner__eyebrow--desktop">
               <span aria-hidden="true">↘ </span>
@@ -88,23 +106,6 @@ export function ProjectNextBanner({
                 →
               </span>
             </span>
-          </div>
-
-          <div className="project-next-banner__media">
-            {cover ? (
-              <ProjectDetailImage
-                src={cover}
-                alt={nextProject.baslik}
-                variant="cover"
-                sizes="(max-width: 767px) 100vw, 55vw"
-              />
-            ) : (
-              <ImagePlaceholder
-                label={nextProject.baslik[0] ?? "•"}
-                color={nextProject.renk}
-                className="project-next-banner__placeholder"
-              />
-            )}
           </div>
         </div>
       </ScrollToTopLink>

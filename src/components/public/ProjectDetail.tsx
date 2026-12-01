@@ -165,7 +165,8 @@ export function ProjectDetail({
                       videoSrc={slot.videoSrc}
                       alt={`${title} — video ${i + 1}`}
                       variant="gallery"
-                      playback="click"
+                      playback="auto"
+                      loadEagerly
                       playLabel={
                         locale === "en" ? "Play video" : "Videoyu oynat"
                       }
@@ -183,8 +184,8 @@ export function ProjectDetail({
                       videoSrc={videoSrc}
                       alt={`${title} — galeri görseli ${i + 1}`}
                       variant="gallery"
-                      photoFit={photoFit}
-                      playback={videoSrc ? "click" : "auto"}
+                      photoFit={videoSrc ? false : photoFit}
+                      playback="auto"
                       playLabel={
                         locale === "en" ? "Play video" : "Videoyu oynat"
                       }

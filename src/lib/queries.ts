@@ -15,7 +15,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   siteAdi: "kruv",
   tagline: "Paylaşmaya değer markalar tasarlıyoruz.",
   footerYazi: "Estd 2022",
-  instagramUrl: "https://www.instagram.com/kruvsocial/",
+  instagramUrl: "https://www.instagram.com/kruvmedya/",
   xUrl: "",
   linkedinUrl: "https://www.linkedin.com/company/kruv/?viewAsMember=true",
   behanceUrl: "https://www.behance.net/kruv",

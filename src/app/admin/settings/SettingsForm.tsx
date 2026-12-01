@@ -171,7 +171,7 @@ export function SettingsForm({ initial }: { initial: SiteSettings }) {
         </div>
         <p className="b1 mb-5" style={{ color: "var(--b1-color)" }}>
           Boş bırakılanlar gösterilmez. Tam adres girin (örn.{" "}
-          <span className="b2">https://instagram.com/kruv</span>).
+          <span className="b2">https://instagram.com/kruvmedya</span>).
         </p>
         <div className="grid gap-4 sm:grid-cols-2">
           <Field label="Instagram">

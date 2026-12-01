@@ -187,9 +187,11 @@ export function ProjectDetailMedia({
   }, [videoSrc, reducedMotion, tryPlay]);
 
   const showVideoVisible = clickMode
-    ? activated && !playError && videoReady
+    ? activated && !playError
     : Boolean(videoSrc) && loadVideo && !reducedMotion && videoReady;
-  const hidePosterLayer = showVideoVisible;
+  const hidePosterLayer = clickMode
+    ? activated && !playError && videoReady
+    : showVideoVisible;
 
   const showPlayButton =
     Boolean(videoSrc) &&
@@ -351,6 +353,7 @@ export function ProjectDetailMedia({
           onPlay={() => {
             setPlayError(false);
             setAutoplayBlocked(false);
+            setVideoReady(true);
           }}
           onError={() => {
             setPlayError(true);

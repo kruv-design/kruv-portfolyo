@@ -64,20 +64,20 @@ export function LetsTalkMarquee({
 }: LetsTalkMarqueeProps) {
   const href = contactHref ?? projectCtaHref(locale);
   const line1 = messages
-    ? t(messages, "home.letsTalk.line1", "Tasarlanmaya değer")
+    ? t(messages, "home.letsTalk.line1", "Paylaşmaya değer")
     : locale === "tr"
-      ? "Tasarlanmaya değer"
-      : "got a brand ";
+      ? "Paylaşmaya değer"
+      : "Got a story";
   const line2 = messages
-    ? t(messages, "home.letsTalk.line2", "markanız mı var?")
+    ? t(messages, "home.letsTalk.line2", "bir hikâyeniz mi var?")
     : locale === "tr"
-      ? "markanız mı var?"
-      : "worth building?";
+      ? "bir hikâyeniz mi var?"
+      : "worth sharing?";
   const cta = messages
-    ? t(messages, "home.letsTalk.cta", "Projeye başla")
+    ? t(messages, "home.letsTalk.cta", "Birlikte üretelim")
     : locale === "tr"
-      ? "Projeye başla"
-      : "Start a project";
+      ? "Birlikte üretelim"
+      : "Let's create together";
 
   return (
     <section className="lets-talk" lang={locale} aria-labelledby={headingId}>
