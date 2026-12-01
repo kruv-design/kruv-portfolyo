@@ -5,7 +5,7 @@ import { withLocale } from "@/lib/i18n/path";
 import type { BlogPost } from "@/types";
 import { ImagePlaceholder } from "@/components/ui/ImagePlaceholder";
 
-/** Blog liste kartı — Figma: kapak (rounded 12) + 32px başlık. */
+/** Blog liste kartı — kapak + kompakt başlık (b2 ölçeği). */
 export function BlogCard({
   post,
   index,

@@ -907,7 +907,7 @@ i {
 .blog-card {
   display: flex;
   flex-direction: column;
-  gap: var(--space-lg);
+  gap: var(--space-4);
   text-decoration: none;
   color: inherit;
 }
@@ -947,13 +947,13 @@ i {
 
 .blog-card__title {
   margin: 0;
-  padding-inline: var(--space-3);
-  font-family: var(--font-display);
-  /* Liste kartı — global h3 (32px) yerine daha kompakt ölçek */
-  font-size: clamp(var(--type-b1), 0.875rem + 0.45vw, 1.375rem);
+  padding-inline: var(--space-2);
+  font-family: var(--b2-font-family);
+  /* Liste kartı — proje kartı h3 (32px) değil; kompakt b2 ölçeği */
+  font-size: clamp(0.8125rem, 0.78rem + 0.12vw, 0.9375rem);
   font-weight: 500;
-  line-height: 1.3;
-  letter-spacing: 0;
+  line-height: 1.42;
+  letter-spacing: var(--b2-letter-spacing);
   color: var(--ink);
 }
 
