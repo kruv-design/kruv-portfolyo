@@ -35,6 +35,18 @@ function pickSettingsUrl(value: unknown, fallback: string): string {
   return v || fallback;
 }
 
+const KRUV_INSTAGRAM_URL = DEFAULT_SITE_SETTINGS.instagramUrl;
+
+/** Eski @kruvsocial / instagram.com/kruv — canlı DB deploy öncesi kalsa bile footer doğru URL. */
+function normalizeInstagramUrl(value: unknown): string {
+  const v = typeof value === "string" ? value.trim() : "";
+  if (!v) return KRUV_INSTAGRAM_URL;
+  const lower = v.toLowerCase();
+  if (lower.includes("kruvsocial")) return KRUV_INSTAGRAM_URL;
+  if (/instagram\.com\/kruv\/?(?:\?|#|$)/i.test(lower)) return KRUV_INSTAGRAM_URL;
+  return v;
+}
+
 const LEGACY_FOOTER_YAZI = new Set([
   "kruv. — portfolyo",
   "kruv.-portfolyo",
@@ -162,7 +174,7 @@ export async function getSettings(): Promise<SiteSettings> {
       ),
       tagline: row?.tagline ?? DEFAULT_SITE_SETTINGS.tagline,
       footerYazi: normalizeFooterYazi(row?.footerYazi),
-      instagramUrl: pickSettingsUrl(row?.instagramUrl, DEFAULT_SITE_SETTINGS.instagramUrl),
+      instagramUrl: normalizeInstagramUrl(row?.instagramUrl),
       xUrl: pickSettingsUrl(row?.xUrl, DEFAULT_SITE_SETTINGS.xUrl),
       linkedinUrl: pickSettingsUrl(row?.linkedinUrl, DEFAULT_SITE_SETTINGS.linkedinUrl),
       behanceUrl: pickSettingsUrl(row?.behanceUrl, DEFAULT_SITE_SETTINGS.behanceUrl),

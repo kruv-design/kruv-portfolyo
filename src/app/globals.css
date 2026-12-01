@@ -3912,7 +3912,7 @@ i {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-/* 4 video — 2×2 (hospitality ile aynı ritim, hücreler daha geniş) */
+/* 4 video — mobil 2×2; masaüstü 4’lü yan yana (aşağıdaki media) */
 .protel-clients__videos--count-4 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(var(--space-3), 3.5vw, var(--protel-media-gap));
@@ -3934,11 +3934,13 @@ i {
 
 @media (min-width: 900px) {
   .protel-clients__videos--count-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: clamp(var(--space-4), 2.5vw, var(--space-8));
+    justify-items: stretch;
   }
 
   .protel-clients__videos--count-4 .protel-video__el {
-    max-height: min(62dvh, 42rem);
+    max-height: min(72dvh, 36rem);
   }
 }
 
@@ -3950,6 +3952,7 @@ i {
   }
 
   .protel-clients__videos--count-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-3);
   }
 
@@ -4532,7 +4535,7 @@ i {
   display: none;
 }
 
-/* Videolar — 2×2 grid, tam shell genişliği */
+/* Videolar — mobil 2×2 / masaüstü 4’lü, tam shell genişliği */
 .marketing-home-figma .home-social-clients .protel-clients__videos {
   width: 100%;
   max-width: 100%;
