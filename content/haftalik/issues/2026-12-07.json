@@ -1,0 +1,74 @@
+{
+  "sayi": "2026-12-07",
+  "tarih": "2026-12-07",
+  "mercek": "gece",
+  "beatler": ["iz", "tat", "cizik", "kapi"],
+  "yayinda": false,
+  "gorselHedef": {
+    "kapak": "kruv-portfolio/blog/gece-sayfasi-ne-icecegini-soylemiyor-kapak",
+    "iz": "kruv-portfolio/blog/gece-sayfasi-ne-icecegini-soylemiyor-iz",
+    "tat": "kruv-portfolio/blog/gece-sayfasi-ne-icecegini-soylemiyor-tat"
+  },
+  "kaynaklar": [
+    {
+      "ad": "The Brand Identity, Studio Roses, Terreno",
+      "url": "https://the-brandidentity.com/project/how-studio-roses-made-a-hotel-feel-like-part-of-its-neighbourhood",
+      "tur": "tasarim-yayini",
+      "ne": "1 Ekim 2026. Palma, Terreno Barrio Hotel. Studio Roses. Dos Rombos, Destape'nin bir kat altında. Ad, İspanyol televizyonunun yetişkin kuşağa koyduğu iki baklavadan geliyor. Logo iki baklava, isim yanında durmuyor."
+    },
+    {
+      "ad": "Terreno Barrio Hotel",
+      "url": "https://www.terrenohotel.com/en/",
+      "tur": "otel-sayfasi",
+      "ne": "Gün akışı sitede. 12.30 vermut, Palma güneşi. 23.30 başlığı: gece burada başlıyor. Plaça Gomila. Dos Rombos sayfası 22.00-02.00. İlk cümle adı bir slogana koyuyor. Adres Av. Joan Miró 73 ve 75."
+    },
+    {
+      "ad": "Destape, gece menüsü",
+      "url": "https://www.terrenohotel.com/en/destape-restaurante-palma/",
+      "tur": "restoran-sayfasi",
+      "ne": "Açılış her gün 19.00-00.00. Bar cuma ve cumartesi 02.00'ye kadar. Menü dosyası destape_noche_menu: koyun sütü ve İber jambonlu kroket, trüflü bikini (jambon, Emmental), Mallorca ton tartarı, ajo blanco, badem, piparras. Fiyat yazıya girmedi."
+    }
+  ],
+  "bakilamayan": [
+    "Instagram @terrenohotel giriş duvarına düştü. Izgara açılmadı, kare notu alınmadı."
+  ],
+  "post": {
+    "slug": "gece-sayfasi-ne-icecegini-soylemiyor",
+    "baslik": "Gece sayfası ne içeceğini söylemiyor",
+    "title": "The night page will not say what you are drinking",
+    "aciklama": "Misafir gündüz elinde ne olduğunu bilir. Gece olunca da aynı şeyi ister.\n\nPalma'da Terreno adlı bir otelin sitesinde öğlen on iki buçukta bir vermut vardır. Saat 23.30'da gece başlıyor denir ve cümle birden her kulübe uyar. Karanlık basınca sayfa neden eline bir şey vermez?",
+    "description": "A guest knows what they are holding in the daytime. They want the same once it is night.\n\nOn the site of a hotel in Palma called Terreno, half past twelve is a vermouth. At half past eleven the night is said to begin, and the sentence would fit any club. Why does the page stop handing you something once it is dark?",
+    "kapak": "/haftalik/2026-12-07/kapak.jpg",
+    "yayinda": false,
+    "bolumler": [
+      {
+        "baslik": "Mutfak tabağın adını yazmış",
+        "title": "The kitchen named the plate",
+        "metin": "Bu hafta aynı otelin gününü ve gecesini yan yana okuduk.\n\nSitede mahallede bir gün anlatılıyor. Öğlen on iki buçukta ritüel bir vermut: yanında atıştırılacak bir şey ve Palma'nın güneşi. Akşam yemeği Destape adlı restoranda. Listenin dosya adı gece menüsü. İçinde akşam yemeği var ve çok belirli. Koyun sütü ve İber jambonuyla kroket. Trüflü bikini, yani jambon ve Emmental peynirli sıcak sandviç. Mallorca'da tutulan ton balığından tartar, bademli soğuk sarımsak sosu ve ince yeşil biberle. Restoran her gün akşam yediden gece yarısına kadar açık. Bar, cuma ve cumartesi sabaha karşı ikiye kadar açık kalıyor.\n\nSaat 23.30'da başlık değişiyor. Gece burada başlıyor. Işıklar kısılıyor, müzik yükseliyor, mahalledeki Plaça Gomila meydanı gidilecek yer ilan ediliyor. Kulübün adı Dos Rombos. Kapısı akşam ondan sabah ikiye kadar açık. İlk cümle, bazı gecelerin kendiliğinden geçtiğini, bazılarının üzerinde bu adın yazılı olduğunu söylüyor. Sonra samimi, çağrıştırıcı, özenle tasarlanmış bir alandan söz ediyor. İki gece birbirine benzemiyormuş. Sayfa kendini Palma'nın en seçkin kulüplerinden biri diye anlatıyor.\n\nMutfak tabağın adını yazmış. Gece sayfası misafirin elinde ne olacağını yazmamış.",
+        "text": "This week we read the day and the night of the same hotel side by side.\n\nThe site walks you through a day in the neighbourhood. At half past twelve the ritual is a vermouth, something small to eat, and the Palma sun. Dinner is at a restaurant called Destape. The file is named as the night menu. What is inside is dinner, and it is specific. Croquettes of sheep's milk and Iberian ham. A truffled bikini, which is a hot sandwich of ham and Emmental. Tuna tartare from fish caught in Mallorca, with a cold almond and garlic sauce and a thin green pepper. The restaurant is open every day from seven in the evening until midnight. On Friday and Saturday the bar stays open until two in the morning.\n\nAt half past eleven the heading changes. The night starts here. The lights go down, the music gets louder, and Plaça Gomila, the square in the neighbourhood, is declared the place to be. The club is called Dos Rombos. The door is open from ten at night until two in the morning. The first sentence says some nights happen on their own, and some have this name written all over them. Then it talks about an intimate, evocative, carefully designed space. No two nights are the same. The page calls itself one of Palma's most exclusive clubs.\n\nThe kitchen named the plate. The night page never wrote what ends up in your hand.",
+        "gorsel": "/haftalik/2026-12-07/iz.jpg"
+      },
+      {
+        "baslik": "İki baklava, yanında ad yok",
+        "title": "Two diamonds, and no name beside them",
+        "metin": "1 Ekim 2026'da The Brand Identity adlı tasarım yayını, bu otelin işaretini anlatmış. Çizen yer Mallorca'da Studio Roses adlı bir stüdyo. Dos Rombos, Destape'nin bir kat altında. Yemek bitince akşam oraya iniyor.\n\nAd, İspanyol televizyonunun yetişkin kuşağa koyduğu iki baklavadan geliyor. Eskiden ekranda bir uyarıymış. Zamanla davete dönmüş. Stüdyo işareti olduğu gibi bırakmış. İki baklava. Ad yanlarında yazmıyor.\n\nKaranlıkta bir tabela, okunmadan da geceyi söyleyebiliyor. Bu, seçkin kelimesinden daha çok şey taşır. Misafirin gözü bir şekle takılır. Cümle ezberletmez.",
+        "text": "On 1 October 2026, a design magazine called The Brand Identity wrote about this hotel's mark. The work is by a studio in Mallorca called Studio Roses. Dos Rombos sits one floor below Destape. When dinner is over, the evening goes down there.\n\nThe name comes from the two diamonds Spanish television used to put on programmes for adults. On the screen it used to be a warning. Over time it became closer to an invitation. The studio kept the sign as it was. Two diamonds. The name is not written beside them.\n\nIn the dark, a sign can tell you the night without being read. That carries more than the word exclusive. Your eye catches a shape. A sentence does not ask to be memorised.",
+        "gorsel": "/haftalik/2026-12-07/tat.jpg"
+      },
+      {
+        "baslik": "Gece cümlesi başka yere de olur",
+        "title": "That night sentence would fit somewhere else",
+        "metin": "Çoğu yer gündüzü emekle yazar. Saati, yemeği, manzarayı. Geceyi hazır bir cümleye bırakır. O cümle samimi der, eşsiz der, seçkin der. Işıklar kısılır, müzik yükselir. Palma'da da başka bir şehirde de aynı durur.\n\nMisafir bu ayrımı yapmaz. Şunu hisseder: demin bana vermut diyen yer, şimdi bana herkesin gecesini anlatıyor.\n\nİşarette ad, bile bile yanına yazılmamış. Sitede ad bir sloganın içine konmuş. Biri karanlıkta tanıtıyor. Öteki karanlıkta sesini yükseltiyor.",
+        "text": "Most places write the day with care. The hour, the food, the view. They leave the night to a ready-made sentence. That sentence says intimate, says unique, says exclusive. The lights go down, the music comes up. It sounds the same in Palma and in any other city.\n\nA guest does not sort this out. They only feel it: the place that just offered me a vermouth is now describing everybody's night.\n\nOn the sign, the name is left off on purpose. On the site, the name is put inside a slogan. One lets you recognise the night. The other raises its voice in the dark.",
+        "gorsel": ""
+      },
+      {
+        "baslik": "Gece cümlenizi gündüzün yanına koyun",
+        "title": "Read your night sentence next to your day",
+        "metin": "Kendi yerinizde iki satırı yan yana okuyun. Günün en belirli saati. Gecenin ilk cümlesi.\n\nİkincisi başka bir işletmeye de oluyorsa, düzeltilecek yer ışık değil. O cümle. Yerine gecenizin tek doğru şeyini yazın. Mutfağın sustuğu saat, masada kalan tek tatlı, ya da misafirin okumadan tanıdığı işaret.\n\nO cümleyi de gündüz kadar sahiplenin. İşlere bakmak ya da konuşmak için kruv.com yeterli.",
+        "text": "For your own place, read two lines side by side. The most specific hour of your day. The first sentence of your night.\n\nIf the second line would also fit another business, the thing to fix is not the lighting. It is that sentence. Replace it with the one true thing your night does. The hour the kitchen goes quiet, the one sweet still on the table, or the sign a guest can recognise without reading a name.\n\nOwn that sentence the way you own the day. kruv.com is there if you want to look at the work or talk.",
+        "gorsel": ""
+      }
+    ]
+  }
+}
