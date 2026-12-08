@@ -24,6 +24,7 @@ export function ProjectCtaLink({
         tabIndex={tabIndex}
         target="_blank"
         rel="noopener noreferrer"
+        data-contact-cta=""
         {...rest}
       >
         {children}

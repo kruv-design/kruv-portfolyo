@@ -6,6 +6,10 @@ import type { ContactPayloadInput } from "@/lib/validators";
 import type { Locale } from "@/lib/i18n/config";
 import type { Messages } from "@/lib/i18n/get-messages";
 import { track } from "@/lib/analytics/track";
+import {
+  captureLeadFormSubmitted,
+  type LeadFormPlacement,
+} from "@/lib/analytics/posthog-events";
 import { withLocale } from "@/lib/i18n/path";
 import { t } from "@/lib/i18n/t";
 import { KruvStarIcon } from "./KruvStarIcon";
@@ -20,9 +24,12 @@ const INITIAL: ContactPayloadInput = {
 export function ContactForm({
   locale,
   messages,
+  placement = "contact_page",
 }: {
   locale: Locale;
   messages: Messages;
+  /** PostHog `lead_form_submitted.form` değeri — formun bulunduğu yer. */
+  placement?: LeadFormPlacement;
 }) {
   const formId = useId();
   const hpId = `${formId}-hp`;
@@ -112,6 +119,11 @@ export function ContactForm({
         return;
       }
       track("contact_form_submit");
+      // Sunucu honeypot dolu gelirse de 200 { ok: true } döner (bot tuzağı) —
+      // aynı koşulu burada da uygula ki tuzak gönderimleri lead sayılmasın.
+      if (data.ok === true && !hp.trim()) {
+        captureLeadFormSubmitted(placement, locale);
+      }
       setDone(true);
       sessionStorage.removeItem("kruv-contact-session");
     } catch {
@@ -169,7 +181,7 @@ export function ContactForm({
 
       <form
         ref={formRef}
-        className="contact-form contact-form--card"
+        className="contact-form contact-form--card ph-no-capture"
         onSubmit={onSubmit}
         noValidate
       >

@@ -277,6 +277,7 @@ export function HospitalityPage({
             <a
               href={t(messages, "contact.details.whatsappUrl")}
               className="hosp-contact__whatsapp"
+              data-contact-cta="hospitality_whatsapp"
               target="_blank"
               rel="noreferrer"
             >
@@ -286,7 +287,7 @@ export function HospitalityPage({
               <ContactSocials settings={settings} messages={messages} />
             </div>
           </div>
-          <ContactForm locale={locale} messages={messages} />
+          <ContactForm locale={locale} messages={messages} placement="hospitality" />
         </div>
       </section>
     </div>

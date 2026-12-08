@@ -12,6 +12,8 @@ import {
 import { sendGaPageView } from "@/lib/analytics/ga4";
 import { track } from "@/lib/analytics/track";
 import { pingPresence, PRESENCE_HEARTBEAT_MS } from "@/lib/analytics/presence";
+import { syncPostHogConsent } from "@/lib/analytics/posthog-events";
+import { ContactCtaTracker } from "./ContactCtaTracker";
 
 /**
  * GA4 + Microsoft Clarity yükleyici + birinci taraf olay takibi.
@@ -78,10 +80,17 @@ export function Analytics({
     sendGaPageView(pathname);
   }, [hydrated, consent, gaId, pathname]);
 
+  // PostHog üçüncü taraf sayılır → GA4/Clarity ile aynı kural: yalnızca "evet".
+  useEffect(() => {
+    if (!hydrated || consent === null) return;
+    syncPostHogConsent(consent === "granted");
+  }, [hydrated, consent]);
+
   const showBanner = hydrated && consent === null;
 
   return (
     <>
+      <ContactCtaTracker />
       {consent === "granted" && gaId ? (
         <>
           <Script id="ga4-init" strategy="afterInteractive">
