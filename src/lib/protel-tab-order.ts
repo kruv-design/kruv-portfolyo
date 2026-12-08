@@ -11,7 +11,7 @@ export const PROTEL_BRAND_TAB_ORDER = [
 ] as const;
 
 export function orderProtelBrands(brands: ProtelBrand[]): ProtelBrand[] {
-  const rank = new Map(
+  const rank = new Map<string, number>(
     PROTEL_BRAND_TAB_ORDER.map((slug, index) => [slug, index]),
   );
   return [...brands]
