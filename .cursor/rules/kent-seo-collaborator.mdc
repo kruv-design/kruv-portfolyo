@@ -1,0 +1,31 @@
+---
+description: Kent (kentclub) SEO collaborator — PR-only workflow; kurulum ve «kent kaldır» ile erişim kaldırma
+alwaysApply: true
+---
+
+# Kent (kentclub) — kruv-portfolyo erişimi
+
+## İş modeli
+
+- Repo: `kruv-design/kruv-portfolyo` only.
+- Kent / Claude: **branch + pull request**; **asla** `main`’e doğrudan push veya merge etme.
+- Production / merge: yalnızca Cahit (`kruv-design`) onayı.
+
+Detaylı adımlar: `docs/COLLABORATOR_KENT.md`.
+
+## «Kent kaldır» komutu
+
+Kullanıcı **kent kaldır**, **Kent erişimini kaldır**, **Kent’i çıkar** vb. derse:
+
+1. `gh` varsa `docs/COLLABORATOR_KENT.md` içindeki **Erişimi kaldırma** bölümünü uygula (DELETE collaborator, durumu raporla).
+2. `gh` yoksa panel adımlarını yaz; `open https://github.com/settings/installations` ile Claude Configure yolunu göster.
+3. Vercel, env, diğer repolar — **dokunma**.
+4. İş bitince kısa özet: collaborator + Claude app durumu.
+
+## Kurulum isteği
+
+Kullanıcı Kent erişimi kurmak isterse aynı dosyadaki **İlk kurulum** adımlarını sırayla uygula; Claude app kurulumu tarayıcıda kullanıcıya bırakılır.
+
+## PR inceleme
+
+Kent PR’larında normal code review; merge yalnızca kullanıcı açıkça istediğinde.
