@@ -21,6 +21,14 @@ const config: NextConfig = {
   outputFileTracingRoot: path.join(__dirname),
   async redirects() {
     return [
+      // Tek adres: www.kruv.com → kruv.com (kalıcı 308). Google bazı sayfaları www ile indeksliyordu.
+      // /api hariç: www'de açık kalmış sekmelerdeki iletişim formu çalışmaya devam etsin.
+      {
+        source: "/:path((?!api/).*)",
+        has: [{ type: "host", value: "www\\.kruv\\.com" }],
+        destination: "https://kruv.com/:path",
+        permanent: true,
+      },
       { source: "/portfolio", destination: "/works", permanent: true },
       { source: "/hospitality", destination: "/tr/hospitality", permanent: false },
     ];
