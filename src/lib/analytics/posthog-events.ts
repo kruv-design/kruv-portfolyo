@@ -12,7 +12,10 @@ import type { Locale } from "@/lib/i18n/config";
 
 export type LeadFormPlacement = "contact_page" | "hospitality";
 
-const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+// Kruv PostHog projesinin herkese açık proje anahtarı (phc_). GA4/Clarity kimlikleri gibi
+// tarayıcıya zaten gider; yalnızca olay gönderebilir, veri okuyamaz. Env ile ezilebilir.
+const DEFAULT_POSTHOG_KEY = "phc_r4M9u5UjKsP6P4PY7zqcgXkQ3ePMmEF8jPvvaVTeVHx5";
+const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY || DEFAULT_POSTHOG_KEY;
 const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://eu.i.posthog.com";
 
 function ready(): boolean {
