@@ -3,6 +3,7 @@ import path from "node:path";
 import type { Locale } from "@/lib/i18n/config";
 import { getMessages, type Messages } from "@/lib/i18n/get-messages";
 import { withLocale } from "@/lib/i18n/path";
+import { footerServiceHref } from "@/lib/footer-links";
 import { projectCtaHref } from "@/lib/contact-cta";
 import { ENABLE_PUBLIC_CONTACT } from "@/lib/marketing-flags";
 
@@ -190,8 +191,8 @@ function footerSocialAria(messages: Messages, platform: string): string {
 function buildFooterServiceLinksHtml(locale: Locale, messages: Messages): string {
   const items = messages.footer.serviceLinks
     .map(
-      ({ label, filter }) =>
-        `          <li><a class="site-footer-service-link" href="${withLocale("/works", locale)}?filter=${filter}">${escapeHtml(label)}</a></li>`,
+      (link) =>
+        `          <li><a class="site-footer-service-link" href="${footerServiceHref(link, locale)}">${escapeHtml(link.label)}</a></li>`,
     )
     .join("\n");
   return `        <ul class="site-footer-list site-footer-services">\n${items}\n        </ul>`;

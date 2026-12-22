@@ -274,6 +274,7 @@
     "filterAria": "Proje filtreleri"
   },
   "project": {
+    "hospitalityLink": "Otel ve restoranlar için sosyal medya ve içerik",
     "category": "Kategori",
     "tags": "Etiketler",
     "link": "Bağlantı",
@@ -302,7 +303,7 @@
     "serviceLinks": [
       {
         "label": "Sosyal medya yönetimi",
-        "filter": "social-media"
+        "path": "/hospitality"
       },
       {
         "label": "Marka kimliği",

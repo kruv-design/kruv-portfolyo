@@ -278,6 +278,7 @@
     "filterAria": "Project filters"
   },
   "project": {
+    "hospitalityLink": "Social media and content for hotels and restaurants",
     "category": "Category",
     "tags": "Tags",
     "link": "Link",
@@ -306,7 +307,7 @@
     "serviceLinks": [
       {
         "label": "Social media management",
-        "filter": "social-media"
+        "path": "/hospitality"
       },
       {
         "label": "Brand identity",
