@@ -1,0 +1,98 @@
+{
+  "sayi": "2026-12-14",
+  "tarih": "2026-12-14",
+  "mercek": "isim",
+  "beatler": [
+    "iz",
+    "tat",
+    "cizik",
+    "kapi"
+  ],
+  "yayinda": false,
+  "gorselHedef": {
+    "kapak": "kruv-portfolio/blog/adiniz-bir-resim-olmus-kapak",
+    "iz": "kruv-portfolio/blog/adiniz-bir-resim-olmus-iz",
+    "tat": "kruv-portfolio/blog/adiniz-bir-resim-olmus-tat"
+  },
+  "kaynaklar": [
+    {
+      "ad": "Wallpaper, Chateau Marmont logo",
+      "url": "https://www.wallpaper.com/design-interiors/corporate-design-branding/chateau-marmont-logo-story",
+      "tur": "tasarim-yayini",
+      "ne": "8 Temmuz 2026. Logo Libra yazı karakteri. 1938, Sjoerd Hendrik de Roos, Amsterdam Type Foundry. Pandiscio Co, André Balazs oteli 1990'da aldıktan sonra. Yazıya logo kopyası girmedi."
+    },
+    {
+      "ad": "Chateau Marmont",
+      "url": "https://www.chateaumarmont.com/",
+      "tur": "otel-sayfasi",
+      "ne": "Başlık Chateau Marmont. Alt satır Hollywood. Sekme başlığı West Hollywood Bungalows and Suites. Ortadaki resim bina, Always a safe haven. Always open. Altta André Balazs. Restoran linki Resy. Telefon +1 323 656 1010. Adres 8221 Sunset Blvd."
+    },
+    {
+      "ad": "Resy, Chateau Marmont",
+      "url": "https://resy.com/cities/la/chateau-marmont",
+      "tur": "rezervasyon-sayfasi",
+      "ne": "Ad Chateau Marmont. Konum West Hollywood. Telefon +1 323 848 5908. Fiyat yazılmadı."
+    },
+    {
+      "ad": "Wallpaper, Daphne",
+      "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review",
+      "tur": "tasarim-yayini",
+      "ne": "12 Aralık 2026. Şef Frederik Bille Brahe. Menü ve şarap listesi Scenery Ltd el yazısı. Adres Pilestræde 58, 1112 Copenhagen K. Gillardeau istiridyesi yazıda geçiyor."
+    },
+    {
+      "ad": "Restaurant Daphne",
+      "url": "https://restaurantdaphne.com/",
+      "tur": "restoran-sayfasi",
+      "ne": "Ad bir resim, alt metni Daphne. Bağlantılar About us, Menu, Wine, Book a table. Yazı karakteri Schneidler Daphne. Öğle menüsü iki resim. Hakkında sayfası kendini ilan etmeyen bir yer diyor. Günler 11.30-00.00. Masa EasyTable'a gidiyor."
+    },
+    {
+      "ad": "EasyTable, Restaurant Daphne",
+      "url": "https://book.easytable.com/book/?id=a9528&lang=auto",
+      "tur": "rezervasyon-sayfasi",
+      "ne": "Başlık düz metin Restaurant Daphne. Hakkında cümlesi sayfanın içinde. Fiyat yazılmadı."
+    }
+  ],
+  "bakilamayan": [
+    "Instagram @restaurantdaphne ve @chateaumarmont açılamadı. Izgara notu yok.",
+    "reservations.chateaumarmont.com bu ortamda açılmadı. Yatak odası ekranındaki ad yazıya girmedi."
+  ],
+  "post": {
+    "slug": "adiniz-bir-resim-olmus",
+    "baslik": "Adınız bir resim olmuş",
+    "title": "Your name has become a picture",
+    "aciklama": "Chateau Marmont adlı otelin sitesini açıyorsunuz. Ad başlıkta duruyor. Altındaki resim binayı çizmiş ve bir vaat yazmış: her zaman güvenli bir sığınak, her zaman açık. Misafir o resme bakınca yerin adını değil, bu cümleyi okuyor.\n\nAdı bu kadar bilinen bir otelde bile ilk resim başka bir şey söylüyorsa, misafir kapıya hangi isimle geldiğini nereden bilecek?",
+    "description": "You open the website of a hotel called Chateau Marmont. The name sits in the heading. The picture under it draws the building and writes a promise: always a safe haven, always open. A guest looking at that picture reads the sentence, not the name of the place.\n\nIf the first picture says something else even at a hotel this well known, how is a guest supposed to know which name they came for?",
+    "kapak": "/haftalik/2026-12-14/kapak.jpg",
+    "yayinda": false,
+    "bolumler": [
+      {
+        "baslik": "İki kapıda ad tam oturmuyor",
+        "title": "The name does not sit right at either door",
+        "metin": "Bu hafta aynı duraksamayı iki kapıda gördük.\n\nWallpaper dergisi 8 Temmuz 2026'da bu otelin logosunu anlatmış. Ad, Libra denen eski bir yazıyla çiziliyormuş. Otelin kendi sitesinde başlık Chateau Marmont. Alt satır Hollywood diyor. Sekmenin başlığı ise West Hollywood. Ortadaki resimde otelin adı yok. Bina var, vaat var, en altta otelci André Balazs'ın adı var.\n\nKopenhag'da Daphne adlı bir restoran var. Şefi Frederik Bille Brahe. İlk ekranda restoranın adı bir resim. Seçilip kopyalanmıyor. Altındaki bağlantılar İngilizce: About us, Menu, Wine, Book a table. Öğle menüsü iki sayfa resim. Yemekler elle yazılmış. Bir satırda Gillardeau istiridyesi duruyor. O satırı da seçemiyorsunuz. Wallpaper, 12 Aralık 2026'da bu el yazısını Scenery Ltd adlı bir stüdyonun yaptığını yazıyor.",
+        "text": "We saw the same pause at two doors this week.\n\nOn 8 July 2026, Wallpaper told the story of this hotel's logo. The name is drawn in an old typeface called Libra. On the hotel's own site the heading is Chateau Marmont. The line under it says Hollywood. The browser tab says West Hollywood. The picture in the middle does not contain the hotel's name. There is the building, the promise, and at the bottom the name of the hotelier, André Balazs.\n\nIn Copenhagen there is a restaurant called Daphne. The chef is Frederik Bille Brahe. On the first screen the restaurant's name is a picture. You cannot select it and copy it. The links under it are in English: About us, Menu, Wine, Book a table. The lunch menu is two pages of pictures. The dishes are written by hand. One line is Gillardeau oysters. You cannot select that line either. On 12 December 2026, Wallpaper wrote that this handwriting was made by a studio called Scenery Ltd.",
+        "gorsel": "/haftalik/2026-12-14/iz.jpg"
+      },
+      {
+        "baslik": "Menüdeki ad bir el yazısı",
+        "title": "The names on the menu are a hand",
+        "metin": "Restoranın sitesindeki düz yazı başka bir yazı karakterine bağlı. Adı Schneidler Daphne. Yazı, restoranın adını taşıyor. Misafirin okuduğu menü ise hâlâ el yazısının resmi. Ad bir yerde karakter olmuş, bir yerde seçilemeyen bir sayfa.\n\nEl yazısının keyfi burada. Siyah sayfada yemeğin adı bir elden çıkmış. Fiyat satırın ucunda, ince. Arkadaşınıza göstermek kolay. Yazıp göndermek değil.",
+        "text": "The ordinary type on the restaurant's site is tied to another face. Its name is Schneidler Daphne. The type carries the restaurant's name. The menu a guest actually reads is still a picture of handwriting. The name has become a typeface in one place and a page you cannot select in the other.\n\nThe pleasure is in that hand. On the black page the name of a dish comes from a person's writing. The price sits at the end of the line, small. It is easy to show a friend. It is not easy to type it and send it.",
+        "gorsel": "/haftalik/2026-12-14/tat.jpg"
+      },
+      {
+        "baslik": "Sonraki ekranda ad düzleşiyor",
+        "title": "On the next screen the name goes plain",
+        "metin": "Daphne'de masa ayırt deyince EasyTable adlı bir sayfa açılıyor. Başlık düz harflerle Restaurant Daphne. Restoranın kendi cümlesi de orada: yerin sessiz bir güveni var, kendini ilan etmek zorunda hissetmiyor. İlan etmeyen cümle, adın en düz yazıldığı sayfanın içine konmuş.\n\nChateau Marmont'un restoran bağlantısı Resy'de açılıyor. Ad aynı. Semt aynı sitede iki türlü: sayfada Hollywood, sekmede ve Resy'de West Hollywood. Otelin telefonu +1 323 656 1010. Resy'deki telefon +1 323 848 5908. Misafir aynı adı görüyor ve başka bir numarayı arıyor.",
+        "text": "When you book a table at Daphne, a page called EasyTable opens. The heading is plain type: Restaurant Daphne. The restaurant's own sentence is there too. The place has a quiet confidence and feels no need to announce itself. The sentence about not announcing sits on the page where the name is written in the plainest way.\n\nThe restaurant link at Chateau Marmont opens on Resy. The name is the same. The neighbourhood is two things even before you leave the hotel's site: Hollywood on the page, West Hollywood in the tab and on Resy. The hotel's phone is +1 323 656 1010. The phone on Resy is +1 323 848 5908. A guest sees the same name and calls a different number.",
+        "gorsel": ""
+      },
+      {
+        "baslik": "Üç adı sesli okuyun",
+        "title": "Read the three names out loud",
+        "metin": "Kendi yerinizde üç adı sesli okuyun. İlk ekrandaki adı. Menüdeki bir yemeğin adını. Rezervasyon sayfasındaki adı.\n\nBiri resim, biri rezervasyon sayfasının düz başlığıysa misafir durur. Aynı dükkân mı, emin olamaz.\n\nO üç adı da kapıdaki tabela gibi yazın. Bakmak ya da konuşmak için kruv.com duruyor.",
+        "text": "For your own place, read three names out loud. The name on the first screen. The name of one dish on the menu. The name on the booking page.\n\nIf one is a picture and one is the plain heading of a booking page, a guest pauses. They cannot be sure it is the same shop.\n\nWrite those three names the way the sign on the door is written. kruv.com is there if you want to look or talk.",
+        "gorsel": ""
+      }
+    ]
+  }
+}
