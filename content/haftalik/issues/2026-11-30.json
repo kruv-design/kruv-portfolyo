@@ -1,0 +1,96 @@
+{
+  "sayi": "2026-11-30",
+  "tarih": "2026-11-30",
+  "mercek": "kucuk-nesne",
+  "beatler": ["iz", "tat", "cizik", "kapi"],
+  "yayinda": false,
+  "gorselHedef": {
+    "kapak": "kruv-portfolio/blog/cebindeki-sey-odayi-anlatmiyor-kapak",
+    "iz": "kruv-portfolio/blog/cebindeki-sey-odayi-anlatmiyor-iz",
+    "tat": "kruv-portfolio/blog/cebindeki-sey-odayi-anlatmiyor-tat"
+  },
+  "kaynaklar": [
+    {
+      "ad": "Sight Unseen, Dear Guest",
+      "url": "https://www.sightunseen.com/2026/11/a-metal-heavy-newsletter-from-a-mirror-by-a-female-welder-to-a-graves-inspired-butter-dish/",
+      "tur": "tasarim-yayini",
+      "ne": "7 Kasım 2026. Monica Khemsurov. Silver Lake'te Dear Guest, iç mekân Jialun Xiong. Tereyağı sarısı, tezgâh arkasında sedefli cam, dolaplarda yıldız biçimli Bankston kulplar. Tuvalet duvarına otel eşyası elle boyanmış. Nesnelerin adı sayılmıyor."
+    },
+    {
+      "ad": "Design Milk, Dear Guest",
+      "url": "https://design-milk.com/dear-guest-cafe-studio-jialun-xiong/",
+      "tur": "tasarim-yayini",
+      "ne": "2 Kasım 2026. Malia Agostinelli. Sunset Bulvarı, Silver Lake. Xiong pastane tezgâhını bir varış diye anlatıyor. Kahve ve poğaçanın ötesinde bir karşılama. Tuvalette otellerde görülen motifler elle boyanmış. Küçük anlar, mekânda vakit geçirince bulunuyor."
+    },
+    {
+      "ad": "Eater LA, Dear Guest",
+      "url": "https://la.eater.com/venue/999531/dear-guest",
+      "tur": "restoran-kaydi",
+      "ne": "3440 West Sunset Boulevard, Los Angeles 90026. Kendi sitesi yok. Tek bağlantı instagram.com/dearguest.bakery."
+    },
+    {
+      "ad": "Boutique Hotel Weesp",
+      "url": "https://boutiquehotelweesp.nl/en/het-hotel/",
+      "tur": "otel-sayfasi",
+      "ne": "Dokuz oda, Café Restaurant de Eendracht'ın üstü. Sıcak renk, eski eşya, Nilson yatak, Marie Stella Maris. Anahtarsız, resepsiyon yok. Dijital anahtar e-postayla. Acil durum kartı barda. Giriş restoranın arkasından, 15.00'dan sonra."
+    },
+    {
+      "ad": "St. JOHN",
+      "url": "https://stjohnrestaurant.com/",
+      "tur": "restoran-sayfasi",
+      "ne": "Menü günde iki kez yazılıyor."
+    },
+    {
+      "ad": "St. JOHN Smithfield öğle",
+      "url": "https://stjohnrestaurant.com/smithfield/menu/smithfield-lunch/",
+      "tur": "restoran-sayfasi",
+      "ne": "Pazar 29 Kasım 2026. Madeleines Half Dozen (fifteen minutes) ve bir düzine, aynı parantez. Fiyat satırda duruyor, yazıya alınmadı."
+    }
+  ],
+  "bakilamayan": [
+    "Dear Guest'in Instagram hesabı açılmadı. instagram.com/dearguest.bakery 429 döndü. Izgara, tempo ve yazı notu alınmadı."
+  ],
+  "post": {
+    "slug": "cebindeki-sey-odayi-anlatmiyor",
+    "baslik": "Cebindeki şey odayı anlatmıyor",
+    "title": "The thing in your pocket does not describe the room",
+    "aciklama": "Resepsiyonda size bir şey uzatırlar. Bir kart, bir anahtar, bazen yalnız telefona düşen bir bağlantı. Oda az önce sıcak bir cümleyle anlatılmıştır. Elinize geçen şey ise listedeki bir madde gibi durur.\n\nMisafir odayı, cebine koyduğu şeyden hatırlar. O şey odanın sesiyle konuşmuyorsa, lobi neden bu kadar özenli kurulmuş?",
+    "description": "At the desk they put something in your hand. A card, a key, sometimes only a link that lands on your phone. The room was just described in a warm sentence. What you are holding reads like an item on a list.\n\nA guest remembers the room by the thing they put in a pocket. If that thing does not speak in the room's voice, why was the lobby built with so much care?",
+    "kapak": "/haftalik/2026-11-30/kapak.jpg",
+    "yayinda": false,
+    "bolumler": [
+      {
+        "baslik": "Duvara çizilen küçük şeyler",
+        "title": "The small things painted on the wall",
+        "metin": "Bu hafta elde tutulan şeye iki yerde baktık.\n\nLos Angeles'ta, Silver Lake semtinde, Sunset Bulvarı 3440 numarada Dear Guest adında bir fırın ve kafe var. Kendi sitesi yok. 7 Kasım 2026'da Sight Unseen adlı tasarım yayını, iç mekânı Los Angeles'tan tasarımcı Jialun Xiong'un yaptığını yazdı. Duvarlar tereyağı sarısı. Tezgâhın arkası sedefli cam. Dolaplarda yıldız biçimli kulplar var. Tuvaletin duvarına, otellerde rastlanan küçük şeyler elle boyanmış. Yazı bunların ne olduğunu saymıyor.\n\n2 Kasım'da Design Milk aynı yeri anlattı. Xiong, pastane tezgâhını bir varış gibi kurduğunu söylüyor. Kahve ve poğaçanın ötesinde bir karşılama istediğini ekliyor. Çizimler için de şunu söylüyor: asıl olan, mekânda vakit geçirdikçe bulduğunuz küçük anlar.\n\nAmsterdam yakınındaki Weesp'te Boutique Hotel Weesp adında bir otel var. Dokuz odası, Café Restaurant de Eendracht adlı kafenin üstünde. Sayfa odaları yumuşak ve sıcak renklerle, tek tek seçilmiş eski eşyalarla anlatıyor. Yataklar Nilson. Banyoda Marie Stella Maris marka bakım ürünleri duruyor.\n\nAynı sayfada anahtar bir madde. Saç kurutma makinesi de olanaklar listesinde, anahtarsız oda da. Sayfanın devamında cümle değişiyor. Otelin resepsiyonu yok. Ödeme bitince, kapının nasıl açılacağını anlatan bir mesaj geliyor. Bağlantı e-postayla gidiyor. Kapıyı telefonla açıyorsunuz. E-postaya telefonda ulaşamazsanız, acil durum kartı aşağıdaki barın tezgâhında. Odaya da restoranın arkasındaki kapıdan, saat 15'ten sonra giriliyor.\n\nOda sıcak bir cümleyle yazılmış. Anahtar, kapının nasıl açılacağını anlatan bir mesaj.",
+        "text": "We looked at the thing in the hand in two places this week.\n\nIn Los Angeles, at 3440 Sunset Boulevard in Silver Lake, there is a bakery and cafe called Dear Guest. It has no website of its own. On 7 November 2026, the design publication Sight Unseen wrote that the interior is by Jialun Xiong, a designer in Los Angeles. The walls are butter yellow. Behind the counter the glass is pearlescent. The cabinets have star-shaped knobs. On the bathroom wall, small things you find in hotels are painted by hand. The piece does not say what they are.\n\nOn 2 November, Design Milk wrote about the same place. Xiong says she built the pastry counter as an arrival, and that she wanted a welcome beyond coffee and pastries. About the drawings she says the point is the small moments you find as you spend time in the place.\n\nIn Weesp, near Amsterdam, there is a hotel called Boutique Hotel Weesp. Nine rooms, above a cafe called Café Restaurant de Eendracht. The page describes the rooms in soft, warm colors, with vintage furniture chosen one piece at a time. The beds are Nilson. In the bathroom are care products by Marie Stella Maris.\n\nOn the same page the key is a list item. A hairdryer is on the facilities list, and so is a keyless room. Further down, the sentence changes. The hotel has no front desk. When payment is done, a message arrives explaining how the door opens. The link comes by email. You open the door with your phone. If you cannot reach your email on the phone, the emergency card is at the bar downstairs. You also enter through the door at the back of the restaurant, after 3 in the afternoon.\n\nThe room is written as a warm sentence. The key is a message about how the door opens.",
+        "gorsel": "/haftalik/2026-11-30/iz.jpg",
+        "gorselNot": "Özgün kare. Soluk bir duvarda küçük bir anahtar çizimi, çekmecede yıldız kulp.",
+        "note": "Original frame. A small key drawn on a pale wall, a star knob on the drawer."
+      },
+      {
+        "baslik": "On beş dakika, aynı satırda",
+        "title": "Fifteen minutes, on the same line",
+        "metin": "Londra'da Smithfield'da St. JOHN adında bir restoran var. Menüyü günde iki kez yazıyorlar. Pazar 29 Kasım 2026 öğle menüsünde madeleine satırı, yarım düzinenin yanında parantez içinde on beş dakika diyor. Bir düzine de aynı süreyi yazıyor. Bekleme, sayfanın altına düşmüş bir not değil. Yemeğin adının yanında duruyor.\n\nSiparişi veren kişi, tatlı gelene kadar bekleyeceğini o satırda görüyor. Mutfak süreyi saklamamış. Küçük bir kek, kendi dakikasıyla yazılmış.",
+        "text": "In Smithfield, London, there is a restaurant called St. JOHN. They write the menu twice a day. On the Sunday 29 November 2026 lunch menu, the madeleine line puts fifteen minutes in parentheses beside the half dozen. The dozen says the same. The wait is not a note dropped at the bottom of the page. It sits beside the name of the food.\n\nThe person ordering can see, on that line, that they will wait before the cakes arrive. The kitchen did not hide the time. A small cake, written with its own minutes.",
+        "gorsel": "/haftalik/2026-11-30/tat.jpg",
+        "gorselNot": "Özgün kare. Geniş boşluğu olan bir kâğıt, kenarda üç madeleine.",
+        "note": "Original frame. A sheet with a wide empty margin, three madeleines at the edge."
+      },
+      {
+        "baslik": "Kart, odanın cümlesinden çıkmamış",
+        "title": "The card did not come from the room's sentence",
+        "metin": "Weesp'te oda gerçekten anlatılmış. Sıcak renk, eski eşya, yatak, banyodaki şişe. Anahtar ise bir e-posta. Tek fiziksel kart, telefon açılmayınca bara gidilen acil durum kartı. Misafir onu karşılama diye almıyor. Bir şey ters gidince alıyor.\n\nDear Guest bir otel değil. Yine de tuvalete, otelde rastlanan küçük şeyler elle boyanmış. O çizim mekânın kendisinden çıkmış. Otelin sayfasında anahtar, odanın cümlesine benzemiyor. Kapıyı açan mesajın dili başka.\n\nÇoğu yerde kırılan yer burası. Lobi özenli. Cebinize giren kart, kılıf veya bağlantı hazır bir kalıptan geliyor. Misafir kalıbı görmez. Yalnız şunu hisseder: cebimdeki şey, demin gördüğüm odadan çıkmamış.",
+        "text": "In Weesp the room really is described. Warm color, old furniture, the bed, the bottle in the bathroom. The key is an email. The only physical card is the emergency one you fetch from the bar when the phone will not open. A guest does not receive it as a welcome. They receive it when something goes wrong.\n\nDear Guest is not a hotel. Even so, small things from hotels are painted by hand on the bathroom wall. That drawing came from the place itself. On the hotel's page, the key does not sound like the sentence about the room. The message that opens the door speaks another language.\n\nThis is where most places break. The lobby is carefully made. The card, the sleeve, or the link that goes into your pocket comes from a ready-made template. A guest does not see the template. They only feel this: the thing in my pocket did not come from the room I just saw.",
+        "gorsel": ""
+      },
+      {
+        "baslik": "Bu hafta eldeki şeyi okuyun",
+        "title": "This week, read the thing in the hand",
+        "metin": "Kendi yerinizde misafirin eline verdiğiniz şeyi alın. Kart, kılıf, hesap, peçete ya da telefona giden mesaj. Yanına, odayı anlattığınız cümleyi koyun. İkisini sesli okuyun.\n\nAynı yer gibi durmuyorsa, düzeltilecek olan lobi değil. Eldeki şey.\n\nO şeyi de karşılama kadar sahiplenin. Bakmak ya da konuşmak için kruv.com duruyor.",
+        "text": "In your own place, pick up the thing you put in a guest's hand. The card, the sleeve, the bill, the napkin, or the message that goes to their phone. Set it beside the sentence you wrote about the room. Read the two out loud.\n\nIf they do not sound like the same place, the thing to fix is not the lobby. It is the thing in the hand.\n\nOwn that thing the way you own the welcome. kruv.com is there if you want to look or talk.",
+        "gorsel": ""
+      }
+    ]
+  }
+}

@@ -2,12 +2,23 @@
 
 ## Sıradaki
 
-- Tarih: 2026-11-16
-- Mercek: `sabah`
-- 2026-11-09 boş kalır. Sıradaki blog, 6 Kasım'da yazılan lens sayısıdır.
-- Kaçın: Experimental Roma, Tallow, NotR, "güzel ilk sayfa / soğuk sonraki adım" tekrarı, lens rehberinin tekrarı
+- Tarih: 2026-12-07
+- Mercek: `gece`
+- Tasarım yayını: The Brand Identity
+- 2026-11-09 boş kalır. 2026-11-16 sabah sayısı açık PR'da, main'de değil. 2026-11-23 yazılmadı.
+- Kaçın: Experimental Roma, Tallow, NotR, JEN Hangzhou, Hotel Julien, PEACH Strasbourg, Dear Guest, Boutique Hotel Weesp, St. JOHN, soğuk devam, lens rehberi, sabah ışığı ve saat listesi, eldeki kart
 
 ## Sayılar
+
+### 2026-11-30 · kucuk-nesne
+
+- Slug: `cebindeki-sey-odayi-anlatmiyor`
+- Başlık: Cebindeki şey odayı anlatmıyor
+- Title: The thing in your pocket does not describe the room
+- Not: Sight Unseen ve Design Milk üzerinden Dear Guest. Otel sayfası Boutique Hotel Weesp. Restoran St. JOHN öğle menüsü, 29 Kasım 2026. Instagram açılmadı. Görseller özgün. Fiyat yazılmadı.
+- Yayında: hayır (onay bekler)
+- Dosya: `content/haftalik/issues/2026-11-30.json`
+- Önizleme: `/tr/blog/onizleme/2026-11-30` ve `/en/blog/onizleme/2026-11-30`
 
 ### 2026-11-06 · lens-secimi
 
