@@ -14,6 +14,7 @@ import {
   type HospitalityFilter,
   type HospitalityVideoItem,
 } from "@/lib/hospitality-gallery";
+import { InViewVideo } from "@/components/hospitality/InViewVideo";
 import { MarketingHomeSectionTag } from "@/components/public/MarketingHomeSectionTag";
 import { MarketingHomeKayanYazi } from "@/components/public/MarketingHomeKayanYazi";
 import { ContactForm } from "@/components/public/ContactForm";
@@ -89,17 +90,11 @@ export function HospitalityPage({
           <div className="hosp-videos" aria-label={filterLabels[filter]}>
             {videos.map((clip) => (
               <figure key={clip.id} className="hosp-videos__item">
-                <video
+                <InViewVideo
                   className="hosp-videos__video"
                   src={clip.src}
                   poster={clip.poster}
-                  autoPlay
-                  muted
-                  loop
-                  controls
-                  playsInline
-                  preload="metadata"
-                  aria-label={locale === "en" ? clip.altEn : clip.altTr}
+                  label={locale === "en" ? clip.altEn : clip.altTr}
                 />
               </figure>
             ))}
@@ -187,20 +182,19 @@ export function HospitalityPage({
               >
                 <div className="hosp-feedback__media">
                   {videoSrc ? (
-                    <video
+                    <InViewVideo
                       className="hosp-feedback__video"
-                      src={videoSrc}
-                      poster={`${videoSrc.replace(
+                      src={videoSrc.replace(
                         /\/upload\//,
-                        "/upload/so_0,f_jpg,q_auto/",
-                      ).replace(/\.mp4$/i, ".jpg")}`}
-                      autoPlay
-                      muted
-                      loop
-                      controls
-                      playsInline
-                      preload="metadata"
-                      aria-label={`${item.name} — ${item.role}`}
+                        "/upload/f_mp4,vc_h264,q_auto,c_limit,w_720/",
+                      )}
+                      poster={videoSrc
+                        .replace(
+                          /\/upload\//,
+                          "/upload/so_0,f_jpg,q_auto,c_limit,w_720/",
+                        )
+                        .replace(/\.mp4$/i, ".jpg")}
+                      label={`${item.name} — ${item.role}`}
                     />
                   ) : null}
                 </div>

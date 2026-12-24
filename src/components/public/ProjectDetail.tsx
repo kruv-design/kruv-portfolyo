@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { ScrollToTopLink } from "./ScrollToTopLink";
 import type { Project } from "@/types";
 import { projectIntroForLocale, projectTitleForLocale } from "@/lib/project-locale";
@@ -13,6 +14,13 @@ import { Lightbox, type LightboxItem } from "./Lightbox";
 import { ProjectDetailMedia } from "./ProjectDetailMedia";
 import { LetsTalkMarquee } from "./LetsTalkMarquee";
 import { ProjectNextBanner } from "./ProjectNextBanner";
+
+/** Otel / restoran işleri: girişin altında hospitality sayfasına link gösterilir. */
+const HOSPITALITY_PROJECT_SLUGS = new Set([
+  "opera-hotel-bosphorus",
+  "gg-pizza",
+  "pricing-coach",
+]);
 
 export function ProjectDetail({
   project,
@@ -112,6 +120,17 @@ export function ProjectDetail({
             {title}
           </h1>
           {intro ? <p className="b1 mt-6">{intro}</p> : null}
+          {HOSPITALITY_PROJECT_SLUGS.has(project.slug) ? (
+            <p className="b1 mt-6">
+              <Link
+                href={withLocale("/hospitality", locale)}
+                className="font-medium underline underline-offset-4"
+                style={{ color: "var(--accent)" }}
+              >
+                {messages.project.hospitalityLink} →
+              </Link>
+            </p>
+          ) : null}
         </header>
 
         <aside className="project-detail-aside animate-fadeUp">

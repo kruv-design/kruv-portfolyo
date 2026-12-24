@@ -2,14 +2,10 @@ import Link from "next/link";
 import type { Locale } from "@/lib/i18n/config";
 import type { Messages } from "@/lib/i18n/get-messages";
 import { withLocale } from "@/lib/i18n/path";
+import { footerServiceHref } from "@/lib/footer-links";
 import type { SiteSettings } from "@/types";
 import { ENABLE_PUBLIC_CONTACT } from "@/lib/marketing-flags";
 import { SocialFooterLinks } from "./SocialFooterLinks";
-
-function footerWorksHref(locale: Locale, filter?: string): string {
-  const base = withLocale("/works", locale);
-  return filter ? `${base}?filter=${filter}` : base;
-}
 
 export function SiteFooter({
   settings,
@@ -29,13 +25,13 @@ export function SiteFooter({
           <div className="site-footer-col">
             <h3 className="site-footer-heading">{copy.services}</h3>
             <ul className="site-footer-list site-footer-services">
-              {copy.serviceLinks.map(({ label, filter }) => (
-                <li key={`${filter}-${label}`}>
+              {copy.serviceLinks.map((link) => (
+                <li key={link.label}>
                   <Link
-                    href={footerWorksHref(locale, filter)}
+                    href={footerServiceHref(link, locale)}
                     className="site-footer-service-link"
                   >
-                    {label}
+                    {link.label}
                   </Link>
                 </li>
               ))}
@@ -49,7 +45,7 @@ export function SiteFooter({
                 <Link href={`${withLocale("/", locale)}#hero`}>{copy.home}</Link>
               </li>
               <li>
-                <Link href={footerWorksHref(locale)}>{copy.projects}</Link>
+                <Link href={withLocale("/works", locale)}>{copy.projects}</Link>
               </li>
               <li>
                 <Link href={withLocale("/blog", locale)}>{copy.blog}</Link>
