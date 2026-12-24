@@ -1,0 +1,118 @@
+{
+  "sayi": "2026-12-21",
+  "tarih": "2026-12-21",
+  "mercek": "masa",
+  "beatler": ["iz", "tat", "cizik", "kapi"],
+  "yayinda": false,
+  "gorselHedef": {
+    "kapak": "kruv-portfolio/blog/menude-once-ne-okunuyor-kapak",
+    "iz": "kruv-portfolio/blog/menude-once-ne-okunuyor-iz",
+    "tat": "kruv-portfolio/blog/menude-once-ne-okunuyor-tat"
+  },
+  "kaynaklar": [
+    {
+      "ad": "It's Nice That, Masani Pizza",
+      "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+      "tur": "tasarim-yayini",
+      "ne": "1 Aralık 2026. Saint-Urbain. Forest Hills'te Lillian Pizzeria, Masani olmuş. Üç çocuk: Matty, Sammy, Nicky. Üç pizza kutusu. Eski tabela duruyor, ad Masani Pizza olmuş. Yazıya kutu veya logo kopyası girmedi."
+    },
+    {
+      "ad": "Masani Pizza",
+      "url": "https://masanipizza.com/",
+      "tur": "restoran-sayfasi",
+      "ne": "İlk ekran bordo. Logo resmi. Bağlantılar About, Menu, Order Now, Buy a Gift Card, Merch, Contact Us. Hakkında: Lillian ve Tony 2018'de satmış, 2024'te yeniden satılmış, Mike ve Alexandra 2026'da almış. Çocuk adları Matthew, Samantha, Nicole. İletişimde saat resmi. Alt metin her gün 12-8, 96-01 69th Ave, Forest Hills, 718-520-8749."
+    },
+    {
+      "ad": "Masani Pizza menü dosyası",
+      "url": "https://masanipizza.com/Masani_Menu.pdf",
+      "tur": "menu",
+      "ne": "Tek sayfa, krem zemin, üç sütun. Başlıklar APPS, PIZZA, PASTA. Pizza satırında dilim ve bütün pizza, örnek Cheese 4.00/28. Makarna notu Brooklyn Pasta Lab. Glutensiz için Please call ahead. Dosya 11 Temmuz 2026. Fiyat yazıya sayı olarak girmedi."
+    },
+    {
+      "ad": "Masani sipariş sayfası",
+      "url": "https://order.masanipizza.com/order/masani-pizza/menu",
+      "tur": "siparis-sayfasi",
+      "ne": "Adres satırı Flushing. İlk bölüm Pies, ilk pizza Lori Jayne Buffalo 2.0. Cheese Pie açıklaması thin crust NY pie. Saat 12-8. Sayfa getsauce.com düzeninde."
+    },
+    {
+      "ad": "Toast, Masani Pizza",
+      "url": "https://toast.app/r/masani-pizza/order",
+      "tur": "siparis-sayfasi",
+      "ne": "Öne çıkanlar Cheese Pie, Gemelli Bolognese, House Salad. Sonra Pizza listesi. Saat her gün 12-8. Adres 9601 69th Avenue, Forest Hills."
+    },
+    {
+      "ad": "Beaverkill Valley Inn",
+      "url": "https://www.beaverkillvalleyinn.com/",
+      "tur": "otel-sayfasi",
+      "ne": "İlk başlık MADE FOR MEMORIES. 19 oda, Catskill Park. Adres 7 Barnhart Rd, Lew Beach. Telefon 845.439.4844."
+    },
+    {
+      "ad": "Beaverkill Valley Inn, dining",
+      "url": "https://www.beaverkillvalleyinn.com/dining",
+      "tur": "otel-restoran-menusu",
+      "ne": "Fall 2026. Starters, Entrees, Dessert. Yemek adı var, fiyat yok. Akşam yemeği çarşamba-cumartesi ve pazar, öğle cuma-pazar. Salon Inn Guests and Members. Mutfak kapalı akşamlarda Livingston Manor öneriliyor."
+    },
+    {
+      "ad": "Beaverkill Valley Inn, rooms",
+      "url": "https://www.beaverkillvalleyinn.com/rooms",
+      "tur": "oda-listesi",
+      "ne": "Başlık Room Rates. Queen, King, XL Twin. Oda fiyatı yazılmamış. Rezervasyon için arayın. Giriş 4PM, çıkış 11 AM. Kahvaltı oda ücretine dahil."
+    },
+    {
+      "ad": "Beaverkill Valley Inn, book now",
+      "url": "https://www.beaverkillvalleyinn.com/book-now",
+      "tur": "rezervasyon-sayfasi",
+      "ne": "Inquire now. Tarih bırakılıyor, gerisini han üstleniyor. Telefon aynı."
+    },
+    {
+      "ad": "Beaverkill Valley Inn, FAQ",
+      "url": "https://www.beaverkillvalleyinn.com/questions-answers",
+      "tur": "sss",
+      "ne": "Yemek ve içecekte yüzde 12 facility fee. Oda ücretine binmiyor. Karşılama şarabı, kahve, dondurma, cumartesi çayı sayılıyor."
+    }
+  ],
+  "bakilamayan": [
+    "Instagram @masanipizza açılamadı. Izgara notu yok.",
+    "TikTok @masanipizza 403 verdi. Izgara notu yok.",
+    "Beaverkill iletişim sayfasındaki Livingston Manor adresi yazıya alınmadı. Oda ve yemek sayfalarında Lew Beach duruyor."
+  ],
+  "post": {
+    "slug": "menude-once-ne-okunuyor",
+    "baslik": "Menüde önce ne okunuyor",
+    "title": "What you read first on the menu",
+    "aciklama": "Masani Pizza adlı yerin menüsünü açıyorsunuz. Krem bir kâğıt, üç sütun. Solda mezeler, ortada pizzalar. Pizza satırının sağında iki sayı yan yana duruyor. Biri dilim, biri bütün pizza.\n\nAynı yerin sipariş ekranında önce bütün pizzalar geliyor. Fiyat satırın sonunda. Misafir kâğıtta bir şey, telefonda başka bir liste görüyorsa yemeği nerede seçiyor?",
+    "description": "You open the menu at a pizza place called Masani Pizza. Cream paper, three columns. Starters on the left, pizzas in the middle. At the right of a pizza line, two numbers sit side by side. One is a slice. One is a whole pie.\n\nOn the same place's order screen, whole pies come first. The price sits at the end of the line. If a guest sees one list on paper and another on the phone, where do they actually choose the food?",
+    "kapak": "/haftalik/2026-12-21/kapak.jpg",
+    "yayinda": false,
+    "bolumler": [
+      {
+        "baslik": "Aynı yemek, üç ayrı sıra",
+        "title": "The same food, three different orders",
+        "metin": "Bu hafta iki masaya baktık.\n\nIt's Nice That, 1 Aralık 2026'da New York'un Queens tarafında, Forest Hills'te bir pizzacıyı yazmış. Eski adı Lillian Pizzeria. Mike Chau ve eşi Alexandra yeri 2026'da almış. Yeni ad üç çocuklarından geliyor. Tasarımı Saint-Urbain adlı stüdyo yapmış. Yazıda üç ayrı pizza kutusu var. Eski tabela duruyor. Üstüne yeni ad eklenmiş.\n\nRestoranın kendi sitesinde ilk ekran bordo. Ortada logo duruyor. Altında About, Menu, Order Now yazıyor. Menü ayrı bir sayfa. O sayfada kâğıdın kendisi açılıyor. Tek sayfa. Üç sütun. Pizza satırında dilim ve bütün pizza aynı yerde.\n\nCatskill dağlarında Beaverkill Valley Inn adlı bir han var. Yemek sayfasında Fall 2026 menüsü duruyor. Başlangıçlar, ana yemekler, tatlılar. Yemeklerin adı var. Fiyat yok.",
+        "text": "We looked at two tables this week.\n\nOn 1 December 2026, It's Nice That wrote about a pizza place in Forest Hills, on the Queens side of New York. The old name was Lillian Pizzeria. Mike Chau and his wife Alexandra bought it in 2026. The new name comes from their three children. A studio called Saint-Urbain made the identity. The story shows three different pizza boxes. The old sign is still there. The new name was added on top.\n\nOn the restaurant's own site the first screen is maroon. The logo sits in the middle. Under it the links say About, Menu, Order Now. The menu is a separate page. That page opens the paper itself. One page. Three columns. On a pizza line, the slice and the whole pie sit together.\n\nIn the Catskill mountains there is an inn called Beaverkill Valley Inn. The dining page holds a Fall 2026 menu. Starters, main dishes, dessert. The dishes have names. There are no prices.",
+        "gorsel": "/haftalik/2026-12-21/iz.jpg"
+      },
+      {
+        "baslik": "Dilim ve bütün pizza aynı satırda",
+        "title": "The slice and the whole pie share a line",
+        "metin": "Masani'nin kâğıdında pizza satırı ikiye ayrılıyor. Önce dilim, sonra bir çizgi, sonra bütün pizza. Tek gelen misafir dilimi görüyor. Aile geldiyse bütün pizzayı görüyor. Aynı satır iki kararı birden taşıyor.\n\nMakarna sütununun üstünde kısa bir not var. Makarna Brooklyn Pasta Lab adlı yerden geliyor. Tatlıda mevsim soruluyor. Glutensiz pizza için önceden arayın yazıyor. Kâğıt, siparişten önce konuşmaya yer bırakıyor.\n\nPeynirli pizzanın altında ince hamur, New York dilimi yazıyor. Satır kısa. İnsan ne yiyeceğini bir bakışta anlıyor.",
+        "text": "On Masani's paper, a pizza line splits in two. First the slice, then a slash, then the whole pie. A guest who comes alone sees the slice. A family sees the whole pie. The same line carries two decisions.\n\nA short note sits above the pasta column. The pasta comes from a place called Brooklyn Pasta Lab. Dessert asks about the season. The gluten-free pizza says please call ahead. The paper leaves room to talk before anyone orders.\n\nUnder the cheese pizza it says a thin crust, a New York slice. The line is short. A person knows what they are eating at a glance.",
+        "gorsel": "/haftalik/2026-12-21/tat.jpg"
+      },
+      {
+        "baslik": "Fiyat başka ekranda başka sırayla geliyor",
+        "title": "The price arrives on another screen, in another order",
+        "metin": "Sipariş ekranı başka bir yer. Adres satırında Flushing yazıyor. Kendi sitesinde Forest Hills. İlk pizza Lori Jayne Buffalo. Toast adlı sipariş sayfasında ise önce peynirli pizza, makarna ve salata duruyor. Aynı menü, üç ayrı sıra.\n\nBeaverkill'de oda sayfasının başlığı Room Rates. Odaların adı var. Queen, King, XL Twin. Fiyat yok. Rezervasyon için arayın deniyor. Book Now sayfası tarih soruyor, gerisini han üstleniyor. Yemek ve içeceğe eklenen yüzde on iki ücret menüde değil. Sık sorulan soruların içinde duruyor.\n\nMisafir fiyatı aradığında kâğıt susuyor. Ya da fiyat, başka bir ekranda başka bir sırayla geliyor. İnsan yemeği seçmeden önce yoruluyor.",
+        "text": "The order screen is another place. The address line says Flushing. The restaurant's own site says Forest Hills. The first pizza is Lori Jayne Buffalo. On the Toast order page, a cheese pie, a pasta, and a salad sit first. The same menu, three different orders.\n\nAt Beaverkill the room page is headed Room Rates. The rooms have names. Queen, King, XL Twin. There is no price. The page asks you to call to reserve. The Book Now page asks for dates and says the inn will take care of the rest. A twelve percent charge on food and drink is not on the menu. It sits in the frequently asked questions.\n\nWhen a guest looks for the price, the paper stays quiet. Or the price arrives on another screen, in another order. A person gets tired before they have chosen the food.",
+        "gorsel": ""
+      },
+      {
+        "baslik": "Menüyü üç yerinden açın",
+        "title": "Open the menu in three places",
+        "metin": "Bu hafta kendi menünüzü açın. İlk okunan satıra bakın. Fiyatın nerede durduğuna bakın. Kâğıtta boş yer var mı, ona bakın.\n\nÜçü aynı masadan çıkmıyorsa misafir durur. Yemeği seçmeden önce yorulur.\n\nO kâğıdı da karşılama kadar sahiplenin. Bakmak ya da konuşmak için kruv.com duruyor.",
+        "text": "This week, open your own menu. Look at the first line a guest reads. Look at where the price sits. Look at whether the paper has room to breathe.\n\nIf those three things do not come from the same table, a guest pauses. They get tired before they choose the food.\n\nOwn that paper the way you own the welcome. kruv.com is there if you want to look or talk.",
+        "gorsel": ""
+      }
+    ]
+  }
+}
