@@ -1,0 +1,137 @@
+{
+  "sayi": "2026-12-28",
+  "tarih": "2026-12-28",
+  "mercek": "soguk-devam",
+  "beatler": ["iz", "tat", "cizik", "kapi"],
+  "yayinda": false,
+  "gorselHedef": {
+    "kapak": "kruv-portfolio/blog/oda-listesinin-altinda-baska-sehir-kapak",
+    "iz": "kruv-portfolio/blog/oda-listesinin-altinda-baska-sehir-iz",
+    "tat": "kruv-portfolio/blog/oda-listesinin-altinda-baska-sehir-tat"
+  },
+  "kaynaklar": [
+    {
+      "ad": "Dezeen, Public West Hollywood",
+      "url": "https://www.dezeen.com/2026/12/05/ian-schrager-public-west-hollywood-hotel/",
+      "tur": "tasarim-yayini",
+      "ne": "5 Aralık 2026. Ian Schrager. Eski Standard Hollywood binası, Sunset Strip. 137 oda. Odalar küçük sinema gibi anlatılıyor. Çatı özel park. Louis adlı gün boyu kafe. Yazıya fotoğraf kopyası girmedi."
+    },
+    {
+      "ad": "Dezeen, Grand Café Do",
+      "url": "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/",
+      "tur": "tasarim-yayini",
+      "ne": "21 Aralık 2026. Rotterdam, Groot Handelsgebouw. Eski Brasserie Engels. Tan Do ve Tim Wes. MASA Architects. Sabine Marcelis ışıkları. 1500 metrekare."
+    },
+    {
+      "ad": "Public West Hollywood",
+      "url": "https://www.publichotels.com/westhollywood",
+      "tur": "otel-sayfasi",
+      "ne": "İlk ekranda Lowest Rate Guarantee büyük harfle duruyor. Alt satırda 8300 Sunset Blvd, West Hollywood CA 90069. Telefon 213-838-8300."
+    },
+    {
+      "ad": "Public West Hollywood, rooms and suites",
+      "url": "https://www.publichotels.com/westhollywood/rooms-and-suites",
+      "tur": "oda-listesi",
+      "ne": "Sunset King, Sunset Terrace, Park Terrace ve diğer odalar. Metrekare yerine SQ FT. Listenin altında 215 Chrystie Street, New York NY 10002. Rezervasyon telefonu 888 871 5226, mail reservationsny."
+    },
+    {
+      "ad": "Public West Hollywood, contact",
+      "url": "https://www.publichotels.com/westhollywood/contact",
+      "tur": "iletisim",
+      "ne": "Oda için https://www.publichotels.com/westhollywood/rooms adresi yazılı. Bu adres 404. Açılan oda listesi /rooms-and-suites. İletişim sayfasının kendi alt satırı West Hollywood."
+    },
+    {
+      "ad": "Public West Hollywood, Louis",
+      "url": "https://www.publichotels.com/westhollywood/eat-and-drink/louis",
+      "tur": "otel-kafe",
+      "ne": "Louis: market, fırın, kahve, luncheonette. Saat Daily, 6:30AM - 2:30PM. Çatı için piknik sepeti. Sayfada yemek adı yok."
+    },
+    {
+      "ad": "Grand Café Do",
+      "url": "https://grandcafedo.com/",
+      "tur": "restoran-sayfasi",
+      "ne": "28 Aralık 2026'da ilk blok Noel. Saigon and Paris. Stationsplein 45, Rotterdam. Normal saat 11.30'da başlıyor. Öğleden sonra 15.30-17.00 servis arası."
+    },
+    {
+      "ad": "Grand Café Do, about",
+      "url": "https://grandcafedo.com/about-us/",
+      "tur": "restoran-sayfasi",
+      "ne": "This is not fusion. 2006'da Little V. Kapılar sabahtan sekizde açılır cümlesi duruyor."
+    },
+    {
+      "ad": "Grand Café Do, menu",
+      "url": "https://grandcafedo.com/menu/",
+      "tur": "menu",
+      "ne": "Sayfada kahvaltı, öğle, akşam adları. Fiyat yok. MENU EXAMPLE yazıyor. Akşam listesinde SEA BRASS CRUDO. PDF'te sea bass crudo."
+    },
+    {
+      "ad": "Grand Café Do, lunch PDF",
+      "url": "https://grandcafedo.com/wp-content/uploads/2026/12/Lunch.pdf",
+      "tur": "menu",
+      "ne": "lunch do. Çayların yanında Match with satırı. Paris Breakfast çayı tuzlu kahvaltıyla, croissants and viennoiserie ile Earl Grey. Fiyat yazıya sayı olarak girmedi."
+    },
+    {
+      "ad": "Grand Café Do, dinner PDF",
+      "url": "https://grandcafedo.com/wp-content/uploads/2026/12/Dinner-Menu.pdf",
+      "tur": "menu",
+      "ne": "dinner do. Şef menüsü, istiridye, deniz levreği crudo, Saigon pork belly. Please ask our team for availability. Fiyat yazıya sayı olarak girmedi."
+    },
+    {
+      "ad": "Grand Café Do, contact",
+      "url": "https://grandcafedo.com/contact/",
+      "tur": "iletisim",
+      "ne": "Giriş kolay kaçıyor. Navigasyona Conradstraat yazın, adresi değil. Otopark altta. Hediye kartı rezervasyon düğmesinin yanında."
+    },
+    {
+      "ad": "NoMad Singapore alan adı",
+      "url": "https://www.nomadsingapore.com/",
+      "tur": "otel-sayfasi",
+      "ne": "Alan adı Hilton otel sayfasına yönleniyor. Hilton sayfasının gövdesi bu turda okunamadı. Yazıya Hilton cümlesi alınmadı."
+    }
+  ],
+  "bakilamayan": [
+    "Instagram @publichotels 429 verdi. Izgara notu yok.",
+    "Instagram @grandcafedo 429 verdi. Izgara notu yok.",
+    "Hilton NoMad Singapore sayfası zaman aşımına uğradı ve 403 verdi. Sayfa metni yazıya alınmadı.",
+    "Public /westhollywood/rooms adresi 404. İletişim sayfası yine de bu adresi veriyor."
+  ],
+  "post": {
+    "slug": "oda-listesinin-altinda-baska-sehir",
+    "baslik": "Oda listesinin altında başka bir şehir duruyor",
+    "title": "Another city sits under the room list",
+    "aciklama": "Los Angeles'ta Public West Hollywood adlı otelin odalarına bakıyorsunuz. Sunset King, Park Terrace, loft. Liste bitince alt satır New York'u söylüyor. Chrystie Street, başka bir telefon, başka bir mail.\n\nAna sayfa Sunset Bulvarı'nı yazmıştı. Odayı seçtiğiniz yer başka bir şehre bağlanıyorsa misafir rezervasyonu kime bırakıyor?",
+    "description": "You are looking at the rooms at a hotel called Public West Hollywood, in Los Angeles. Sunset King, Park Terrace, a loft. When the list ends, the last line names New York. Chrystie Street, another phone, another email.\n\nThe homepage had written Sunset Boulevard. If the place where you choose a room ties you to another city, who is the guest leaving the booking with?",
+    "kapak": "/haftalik/2026-12-28/kapak.jpg",
+    "yayinda": false,
+    "bolumler": [
+      {
+        "baslik": "Liste bitince adres değişiyor",
+        "title": "When the list ends, the address changes",
+        "metin": "Bu hafta iki yere baktık. Biri otel, biri kafe.\n\nDezeen, 5 Aralık 2026'da Los Angeles'ta Public West Hollywood adlı oteli yazmış. Ian Schrager'ın yeni evi. Bina Sunset Strip'te. Eskiden Standard Hollywood burada duruyordu. Yazıda odalar küçük bir sinema gibi anlatılıyor. Çatı özel bir park. Alt katta Louis adlı bir kafe var.\n\nOtelin kendi sitesinde ana sayfa West Hollywood diyor. Adres Sunset Bulvarı. Oda listesini açınca iş değişiyor. Odaların adı duruyor. Kimisi terasa bakıyor. Listenin altında New York adresi var. Chrystie Street. Rezervasyon telefonu da New York'un.\n\nİletişim sayfası oda için başka bir adres veriyor. O adres açılmıyor. Misafir odayı seçmek isterken hem yanlış şehre, hem kapalı bir kapıya denk geliyor.",
+        "text": "We looked at two places this week. One is a hotel. One is a cafe.\n\nOn 5 December 2026, Dezeen wrote about a hotel in Los Angeles called Public West Hollywood. It is Ian Schrager's new house. The building is on the Sunset Strip. The Standard Hollywood used to stand here. In the story, the rooms are described as small screening rooms. The roof is a private park. Downstairs there is a cafe called Louis.\n\nOn the hotel's own site, the homepage says West Hollywood. The address is Sunset Boulevard. Open the room list and the work changes. The rooms have names. Some of them face a terrace. Under the list there is a New York address. Chrystie Street. The reservation phone is New York's too.\n\nThe contact page gives another address for the rooms. That address does not open. A guest who wants to choose a room meets both the wrong city and a closed door.",
+        "gorsel": "/haftalik/2026-12-28/iz.jpg"
+      },
+      {
+        "baslik": "Çayın yanında hangi tabağa uyduğu yazıyor",
+        "title": "Beside the tea, the plate it belongs with",
+        "metin": "Rotterdam'da Grand Café Do adlı bir kafe var. Dezeen 21 Aralık 2026'da yazmış. Eski Brasserie Engels'in yerinde. Tan Do ve Tim Wes mekânı Paris ile Saigon arasında kurmuş. Yazıda Sabine Marcelis'in ışıkları, beton kolonlar, uzun bir salon var.\n\nKendi sitelerinde menü sayfası kısa. Kahvaltı, öğle, akşam. Yemeklerin adı duruyor. Fiyat yok. Asıl kâğıt ayrı bir dosyada.\n\nÖğle dosyasında çayların yanında kısa bir satır var. Bu çay kruvasanla içilir. Bu çay taze otlu salatayla. İnsan ne içeceğini yemekle birlikte düşünüyor. Kâğıt, siparişten önce sofrayı kuruyor.",
+        "text": "In Rotterdam there is a cafe called Grand Cafe Do. Dezeen wrote about it on 21 December 2026. It sits where Brasserie Engels used to be. Tan Do and Tim Wes built the place between Paris and Saigon. The story has Sabine Marcelis lights, concrete columns, a long room.\n\nOn their own site the menu page is short. Breakfast, lunch, dinner. The dishes have names. There are no prices. The real paper is a separate file.\n\nOn the lunch file, a short line sits beside the teas. This tea is drunk with a croissant. This tea goes with a salad of fresh herbs. A person thinks about the drink together with the food. The paper sets the table before anyone orders.",
+        "gorsel": "/haftalik/2026-12-28/tat.jpg"
+      },
+      {
+        "baslik": "Aynı yer üç ayrı saat söylüyor",
+        "title": "The same place gives three different hours",
+        "metin": "Public'in iletişim sayfası oda için /rooms adresini yazıyor. Açılan liste /rooms-and-suites. Louis sayfasında kafe sabah 6.30'da açılıyor, öğleden sonra 2.30'da kapanıyor. Yazı gün boyu kafe demişti. Misafir saatine bakınca başka bir gün görüyor.\n\nGrand Café Do'nun hakkında sayfası kapıların sabah sekizde açıldığını söylüyor. Ana sayfadaki normal saat 11.30. Menü sayfasındaki akşam listesinde deniz levreğinin adı yanlış yazılmış. Dosyada doğru hali duruyor.\n\nBunlar küçük kaymalar. Misafir yine de durur. Az önce okuduğu yer, bir sonraki satırda başka bir yere dönmüştür.",
+        "text": "Public's contact page writes the /rooms address for the rooms. The list that opens is /rooms-and-suites. On the Louis page the cafe opens at 6.30 in the morning and closes at 2.30 in the afternoon. The story had called it an all-day cafe. When a guest checks the hours, they see another day.\n\nThe about page at Grand Cafe Do says the doors open at eight in the morning. The regular hours on the homepage start at 11.30. On the dinner list on the menu page, the sea bass is spelled wrong. The file has the right name.\n\nThese are small slips. A guest still pauses. The place they just read has become somewhere else on the next line.",
+        "gorsel": ""
+      },
+      {
+        "baslik": "Bu hafta alt satırı da okuyun",
+        "title": "This week, read the last line too",
+        "metin": "Kendi yeriniz için üç şeyi açın. Ana sayfa. Misafirin hemen sonra girdiği oda listesi ya da menü. Bir de o sayfanın en alt satırı.\n\nAlt satırdaki şehir, telefon ve saat üstteki cümleyle aynı yeri söylüyorsa misafir devam eder. Söylemiyorsa durur.\n\nO alt satırı da karşılama kadar sahiplenin. Bakmak ya da konuşmak için kruv.com duruyor.",
+        "text": "For your own place, open three things. The homepage. The room list or the menu a guest enters right after. Then the last line of that page.\n\nIf the city, the phone, and the hours on that last line name the same place as the sentence above, a guest continues. If they do not, the guest pauses.\n\nOwn that last line the way you own the welcome. kruv.com is there if you want to look or talk.",
+        "gorsel": ""
+      }
+    ]
+  }
+}

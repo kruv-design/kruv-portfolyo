@@ -24,10 +24,15 @@ export async function generateMetadata({
 }: {
   params: Promise<Params>;
 }): Promise<Metadata> {
-  const { sayi } = await params;
+  const { sayi, locale } = await params;
   const issue = previewAcik() ? readHaftalikIssue(sayi) : null;
+  const title = !issue
+    ? "Önizleme"
+    : locale === "en"
+      ? issue.post.title
+      : issue.post.baslik;
   return {
-    title: issue ? issue.post.baslik : "Önizleme",
+    title,
     robots: { index: false, follow: false },
   };
 }
